@@ -97,11 +97,15 @@ contract AIPoweredNegotiation {
 Buyers submit offers, and the contract auto-negotiates the price.
 
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 06 35 30" src="https://github.com/user-attachments/assets/d8088703-40c2-4f97-bd05-35856cde9088" />
+
 If the buyer’s offer is fair, the deal is executed.
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 06 35 51" src="https://github.com/user-attachments/assets/ffdfd90a-63d8-495c-a1aa-76c23d4fffe8" />
 
 
 If the offer is too low, the contract suggests a counteroffer.
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 06 36 01" src="https://github.com/user-attachments/assets/ab069647-1c7e-4d82-8eea-9181aa5fbfc0" />
 
 
 # High-Level Overview:
